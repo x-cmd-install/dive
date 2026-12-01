@@ -14,11 +14,11 @@ x install dive
 
 ## Code insight
 
-Total: **27,577** lines of code across **191** files in the top 5 languages.
+Total: **28,725** lines of code across **193** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,656 | 1,252 | 2,450 | 145 |
+| Go | 15,804 | 1,364 | 2,589 | 147 |
 | Json | 12,533 | 0 | 0 | 34 |
 | Yaml | 340 | 28 | 60 | 8 |
 | Makefile | 27 | 7 | 13 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.13.1` (2025-03-29)
-- **Last commit**: 2026-11-17
+- **Last commit**: 2026-11-30
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 54,777 · **Forks**: 2,013 · **Open issues**: 378 · **Contributors**: 82
+- **Stars**: 54,782 · **Forks**: 2,012 · **Open issues**: 378 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 167 · **Open PRs**: 39 · **Closed issues**: 260 · **Open issues**: 118 · **Commits**: 511
+- **Releases**: 28 · **Merged PRs**: 168 · **Open PRs**: 38 · **Closed issues**: 260 · **Open issues**: 118 · **Commits**: 512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 2 | 13 | 0 | 0 | 2 |
-| last60d | 2026-10-01 | 0 | 3 | 14 | 1 | 0 | 3 |
-| 90d | 2026-09-01 | 0 | 3 | 15 | 2 | 0 | 3 |
-| last180d | 2026-06-03 | 0 | 3 | 21 | 3 | 0 | 3 |
-| 360d | 2025-12-05 | 0 | 3 | 33 | 7 | 4 | 3 |
-| last720d | 2024-12-10 | 2 | 24 | 38 | 29 | 14 | 28 |
+| 30d | 2026-11-01 | 0 | 3 | 12 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 0 | 4 | 13 | 1 | 0 | 4 |
+| 90d | 2026-09-02 | 0 | 4 | 14 | 2 | 0 | 4 |
+| last180d | 2026-06-04 | 0 | 4 | 20 | 3 | 0 | 4 |
+| 360d | 2025-12-06 | 0 | 4 | 32 | 7 | 4 | 4 |
+| last720d | 2024-12-11 | 2 | 25 | 37 | 29 | 14 | 29 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for dive lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:17:41Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:24:35Z._
