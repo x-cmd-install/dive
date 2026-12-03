@@ -40,13 +40,6 @@
     - MIT
   categories:
     - Development/Tools
-- repo: homebrew
-  srcname: dive
-  visiblename: dive
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Tool for exploring each layer in a docker image
 - repo: altsisyphus
   srcname: dive
   binnames:
@@ -200,6 +193,13 @@
   origversion: null
   status: newest
   summary: Tool for exploring each layer in a docker image
+- repo: homebrew
+  srcname: dive
+  visiblename: dive
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Tool for exploring each layer in a docker image
 - repo: liguros_develop
   srcname: app-containers/dive
   visiblename: app-containers/dive
@@ -213,6 +213,15 @@
     - MIT
   categories:
     - app-containers
+- repo: wakemeops
+  subrepo: secops
+  binname: dive
+  visiblename: dive
+  version: 0.13.0
+  origversion: 0.13.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: macports
   srcname: devel/dive
   binname: dive
@@ -347,17 +356,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: dive
-  binname: dive
-  visiblename: dive
-  version: 0.13.1
-  origversion: 0.13.1-1
-  status: newest
-  summary: A tool for exploring layers in a docker image
-  licenses:
-    - MIT
 - repo: scoop
   subrepo: main
   binname: dive
@@ -409,15 +407,6 @@
   version: 0.13.1
   origversion: 0.13.1-1~ops2deb
   status: newest
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: dive
-  visiblename: dive
-  version: 0.13.0
-  origversion: 0.13.0-1~ops2deb
-  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
