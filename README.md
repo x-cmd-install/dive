@@ -30,9 +30,9 @@ Overall score: **3.6 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (2/10) — 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
+- **Code-Review** (4/10) — Found 9/20 approved changesets -- score normalized to 4
+- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 54,797 · **Forks**: 2,015 · **Open issues**: 378 · **Contributors**: 82
+- **Stars**: 54,799 · **Forks**: 2,016 · **Open issues**: 378 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 168 · **Open PRs**: 44 · **Closed issues**: 260 · **Open issues**: 118 · **Commits**: 512
+- **Releases**: 28 · **Merged PRs**: 168 · **Open PRs**: 47 · **Closed issues**: 260 · **Open issues**: 118 · **Commits**: 512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 3 | 12 | 0 | 0 | 3 |
-| last60d | 2026-10-07 | 0 | 4 | 19 | 1 | 0 | 4 |
-| 90d | 2026-09-07 | 0 | 4 | 20 | 2 | 0 | 4 |
-| last180d | 2026-06-09 | 0 | 4 | 26 | 3 | 0 | 4 |
-| 360d | 2025-12-11 | 0 | 4 | 36 | 7 | 4 | 4 |
-| last720d | 2024-12-16 | 2 | 25 | 43 | 29 | 14 | 29 |
+| 30d | 2026-11-08 | 0 | 3 | 13 | 0 | 0 | 3 |
+| last60d | 2026-10-09 | 0 | 4 | 21 | 1 | 0 | 4 |
+| 90d | 2026-09-09 | 0 | 4 | 22 | 2 | 0 | 4 |
+| last180d | 2026-06-11 | 0 | 4 | 28 | 3 | 0 | 4 |
+| 360d | 2025-12-13 | 0 | 4 | 39 | 7 | 4 | 4 |
+| last720d | 2024-12-18 | 2 | 25 | 46 | 29 | 14 | 29 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for dive lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:59:57Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:27:26Z._
