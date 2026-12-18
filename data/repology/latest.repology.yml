@@ -1,22 +1,35 @@
-- repo: nix_stable_25_05
-  srcname: dive
+- repo: scoop
+  subrepo: main
+  binname: dive
   visiblename: dive
   version: 0.13.1
   origversion: null
   status: newest
-  summary: Tool for exploring each layer in a docker image
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - xiaoyin_c@qq.com
   licenses:
     - MIT
-- repo: homebrew
-  srcname: dive
+- repo: aosc
+  srcname: app-utils/dive
+  binname: dive
   visiblename: dive
-  version: HEAD
+  version: 0.13.1
+  origversion: 0.13.1-8
+  status: newest
+  summary: Tool for exploring layers in a Docker image
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: stalix
+  srcname: bin/dive
+  binname: bin/dive
+  visiblename: bin/dive
+  version: 0.13.1
   origversion: null
-  status: rolling
-  summary: Tool for exploring each layer in a docker image
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: stalix_dev
   srcname: bin/dive
   binname: bin/dive
@@ -28,17 +41,15 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
-- repo: void_x86_64
-  subrepo: x86_64
+- repo: arch
+  subrepo: extra
   srcname: dive
   binname: dive
   visiblename: dive
   version: 0.13.1
-  origversion: 0.13.1_2
+  origversion: 0.13.1-1
   status: newest
-  summary: Container image exploration tool
-  maintainers:
-    - orphan@voidlinux.org
+  summary: A tool for exploring layers in a docker image
   licenses:
     - MIT
 - repo: alpine_3_24
@@ -112,29 +123,6 @@
     - MIT
   categories:
     - Development/Tools
-- repo: aosc
-  srcname: app-utils/dive
-  binname: dive
-  visiblename: dive
-  version: 0.13.1
-  origversion: 0.13.1-8
-  status: newest
-  summary: Tool for exploring layers in a Docker image
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: arch
-  subrepo: extra
-  srcname: dive
-  binname: dive
-  visiblename: dive
-  version: 0.13.1
-  origversion: 0.13.1-1
-  status: newest
-  summary: A tool for exploring layers in a docker image
-  licenses:
-    - MIT
 - repo: aur
   srcname: dive-git
   binname: dive-git
@@ -249,6 +237,13 @@
   origversion: null
   status: newest
   summary: Tool for exploring each layer in a docker image
+- repo: homebrew
+  srcname: dive
+  visiblename: dive
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Tool for exploring each layer in a docker image
 - repo: liguros_develop
   srcname: app-containers/dive
   visiblename: app-containers/dive
@@ -332,6 +327,18 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_25_05
+  srcname: dive
+  visiblename: dive
+  version: 0.13.1
+  origversion: null
+  status: newest
+  summary: Tool for exploring each layer in a docker image
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - MIT
 - repo: nix_stable_25_11
   srcname: dive
   visiblename: dive
@@ -389,33 +396,26 @@
     - dive-debugsource
   visiblename: dive
   version: 0.13.1
-  origversion: 0.13.1-1.7
+  origversion: 0.13.1-1.8
   status: newest
   summary: Tool for exploring each layer in a docker image
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: scoop
-  subrepo: main
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: dive
   binname: dive
   visiblename: dive
   version: 0.13.1
-  origversion: null
+  origversion: 0.13.1_2
   status: newest
+  summary: Container image exploration tool
+  maintainers:
+    - orphan@voidlinux.org
   licenses:
     - MIT
-- repo: stalix
-  srcname: bin/dive
-  binname: bin/dive
-  visiblename: bin/dive
-  version: 0.13.1
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: wakemeops
   subrepo: secops
   binname: dive
