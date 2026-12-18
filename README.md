@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 54,813 · **Forks**: 2,016 · **Open issues**: 378 · **Contributors**: 82
+- **Stars**: 54,816 · **Forks**: 2,016 · **Open issues**: 378 · **Contributors**: 82
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 1 | 11 | 0 | 0 | 1 |
-| last60d | 2026-10-18 | 0 | 4 | 21 | 0 | 0 | 4 |
-| 90d | 2026-09-18 | 0 | 4 | 23 | 2 | 0 | 4 |
-| last180d | 2026-06-20 | 0 | 4 | 27 | 3 | 0 | 4 |
-| 360d | 2025-12-22 | 0 | 4 | 36 | 7 | 4 | 4 |
-| last720d | 2024-12-27 | 2 | 25 | 46 | 29 | 14 | 29 |
+| 30d | 2026-11-18 | 0 | 1 | 10 | 0 | 0 | 1 |
+| last60d | 2026-10-19 | 0 | 4 | 21 | 0 | 0 | 4 |
+| 90d | 2026-09-19 | 0 | 4 | 23 | 2 | 0 | 4 |
+| last180d | 2026-06-21 | 0 | 4 | 27 | 3 | 0 | 4 |
+| 360d | 2025-12-23 | 0 | 4 | 36 | 7 | 3 | 4 |
+| last720d | 2024-12-28 | 2 | 25 | 46 | 29 | 14 | 29 |
 
 ## Release assets
 
@@ -83,6 +83,19 @@ Lowest-scoring checks:
 | [dive_0.13.1_windows_amd64.zip](https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_amd64.zip) | 3.9 MiB | `native/win/x64` |
 | [dive_0.13.1_windows_arm64.zip](https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_arm64.zip) | 3.6 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **40** distros on [repology.org](https://repology.org/project/dive). **32** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.13.1` | ✅ latest |
+| Homebrew | `0.13.1` | ✅ latest |
+| Nix unstable | `0.13.1` | ✅ latest |
+| Void | `0.13.1` | ✅ latest |
+| Alpine edge | `0.13.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.13.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for dive lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dive` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +105,4 @@ Install metadata for dive lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:35:11Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:45:19Z._
