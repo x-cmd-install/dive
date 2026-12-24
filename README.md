@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 54,830 · **Forks**: 2,017 · **Open issues**: 378 · **Contributors**: 81
+- **Stars**: 54,834 · **Forks**: 2,017 · **Open issues**: 378 · **Contributors**: 81
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 10 | 0 | 0 | 1 |
-| last60d | 2026-10-24 | 0 | 4 | 22 | 0 | 0 | 4 |
-| 90d | 2026-09-24 | 0 | 4 | 23 | 1 | 0 | 4 |
-| last180d | 2026-06-26 | 0 | 4 | 27 | 3 | 0 | 4 |
-| 360d | 2025-12-28 | 0 | 4 | 37 | 6 | 3 | 4 |
-| last720d | 2025-01-02 | 2 | 25 | 47 | 29 | 14 | 29 |
+| 30d | 2026-11-24 | 0 | 1 | 10 | 0 | 0 | 1 |
+| last60d | 2026-10-25 | 0 | 4 | 22 | 0 | 0 | 4 |
+| 90d | 2026-09-25 | 0 | 4 | 23 | 1 | 0 | 4 |
+| last180d | 2026-06-27 | 0 | 4 | 27 | 3 | 0 | 4 |
+| 360d | 2025-12-29 | 0 | 4 | 37 | 6 | 3 | 4 |
+| last720d | 2025-01-03 | 2 | 25 | 47 | 29 | 14 | 29 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for dive lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:43:32Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:33:53Z._
