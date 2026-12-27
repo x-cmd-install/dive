@@ -24,16 +24,6 @@ Total: **28,725** lines of code across **193** files in the top 5 languages.
 | Makefile | 27 | 7 | 13 | 1 |
 | Dockerfile | 21 | 2 | 3 | 3 |
 
-## OpenSSF Scorecard
-
-Overall score: **3.6 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (4/10) — Found 9/20 approved changesets -- score normalized to 4
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/wagoodman/dive>
@@ -47,22 +37,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 54,834 · **Forks**: 2,017 · **Open issues**: 378 · **Contributors**: 81
+- **Stars**: 54,838 · **Forks**: 2,015 · **Open issues**: 378 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 168 · **Open PRs**: 48 · **Closed issues**: 260 · **Open issues**: 118 · **Commits**: 512
+- **Releases**: 28 · **Merged PRs**: 168 · **Open PRs**: 47 · **Closed issues**: 260 · **Open issues**: 118 · **Commits**: 512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 1 | 10 | 0 | 0 | 1 |
-| last60d | 2026-10-25 | 0 | 4 | 22 | 0 | 0 | 4 |
-| 90d | 2026-09-25 | 0 | 4 | 23 | 1 | 0 | 4 |
-| last180d | 2026-06-27 | 0 | 4 | 27 | 3 | 0 | 4 |
-| 360d | 2025-12-29 | 0 | 4 | 37 | 6 | 3 | 4 |
-| last720d | 2025-01-03 | 2 | 25 | 47 | 29 | 14 | 29 |
+| 30d | 2026-11-27 | 0 | 1 | 9 | 0 | 0 | 1 |
+| last60d | 2026-10-28 | 0 | 4 | 21 | 0 | 0 | 4 |
+| 90d | 2026-09-28 | 0 | 4 | 22 | 1 | 0 | 4 |
+| last180d | 2026-06-30 | 0 | 4 | 26 | 3 | 0 | 4 |
+| 360d | 2026-01-01 | 0 | 4 | 36 | 6 | 3 | 4 |
+| last720d | 2025-01-06 | 2 | 25 | 46 | 29 | 14 | 29 |
 
 ## Release assets
 
@@ -92,4 +82,4 @@ Install metadata for dive lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:33:53Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:18:23Z._

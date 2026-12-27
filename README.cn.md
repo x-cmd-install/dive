@@ -24,16 +24,6 @@ x install dive
 | Makefile | 27 | 7 | 13 | 1 |
 | Dockerfile | 21 | 2 | 3 | 3 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.6 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (4/10) — Found 9/20 approved changesets -- score normalized to 4
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/wagoodman/dive>
@@ -47,22 +37,22 @@ x install dive
 
 ## 流行度
 
-- **Star**: 54,834 · **Fork**: 2,017 · **开放 issue**: 378 · **贡献者**: 81
+- **Star**: 54,838 · **Fork**: 2,015 · **开放 issue**: 378 · **贡献者**: 81
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 168 · **开放 PR**: 48 · **已关闭 issue**: 260 · **开放 issue**: 118 · **提交数**: 512
+- **发布数**: 28 · **已合并 PR**: 168 · **开放 PR**: 47 · **已关闭 issue**: 260 · **开放 issue**: 118 · **提交数**: 512
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 1 | 10 | 0 | 0 | 1 |
-| last60d | 2026-10-25 | 0 | 4 | 22 | 0 | 0 | 4 |
-| 90d | 2026-09-25 | 0 | 4 | 23 | 1 | 0 | 4 |
-| last180d | 2026-06-27 | 0 | 4 | 27 | 3 | 0 | 4 |
-| 360d | 2025-12-29 | 0 | 4 | 37 | 6 | 3 | 4 |
-| last720d | 2025-01-03 | 2 | 25 | 47 | 29 | 14 | 29 |
+| 30d | 2026-11-27 | 0 | 1 | 9 | 0 | 0 | 1 |
+| last60d | 2026-10-28 | 0 | 4 | 21 | 0 | 0 | 4 |
+| 90d | 2026-09-28 | 0 | 4 | 22 | 1 | 0 | 4 |
+| last180d | 2026-06-30 | 0 | 4 | 26 | 3 | 0 | 4 |
+| 360d | 2026-01-01 | 0 | 4 | 36 | 6 | 3 | 4 |
+| last720d | 2025-01-06 | 2 | 25 | 46 | 29 | 14 | 29 |
 
 ## Release 资产
 
@@ -92,4 +82,4 @@ dive 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:33:54Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:18:25Z._
