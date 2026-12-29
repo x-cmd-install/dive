@@ -24,6 +24,16 @@ Total: **28,725** lines of code across **193** files in the top 5 languages.
 | Makefile | 27 | 7 | 13 | 1 |
 | Dockerfile | 21 | 2 | 3 | 3 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (4/10) — Found 9/20 approved changesets -- score normalized to 4
+- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/wagoodman/dive>
@@ -37,22 +47,22 @@ Total: **28,725** lines of code across **193** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 54,843 · **Forks**: 2,018 · **Open issues**: 381 · **Contributors**: 81
+- **Stars**: 54,852 · **Forks**: 2,022 · **Open issues**: 381 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 168 · **Open PRs**: 50 · **Closed issues**: 260 · **Open issues**: 121 · **Commits**: 512
+- **Releases**: 28 · **Merged PRs**: 168 · **Open PRs**: 53 · **Closed issues**: 260 · **Open issues**: 121 · **Commits**: 512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 12 | 0 | 3 | 0 |
-| last60d | 2026-10-29 | 0 | 4 | 24 | 0 | 3 | 3 |
-| 90d | 2026-09-29 | 0 | 4 | 25 | 1 | 3 | 4 |
-| last180d | 2026-07-01 | 0 | 4 | 29 | 3 | 3 | 4 |
-| 360d | 2026-01-02 | 0 | 4 | 39 | 6 | 6 | 4 |
-| last720d | 2025-01-07 | 2 | 25 | 49 | 29 | 17 | 29 |
+| 30d | 2026-11-29 | 0 | 0 | 15 | 0 | 3 | 0 |
+| last60d | 2026-10-30 | 0 | 3 | 27 | 0 | 3 | 3 |
+| 90d | 2026-09-30 | 0 | 4 | 28 | 1 | 3 | 4 |
+| last180d | 2026-07-02 | 0 | 4 | 32 | 3 | 3 | 4 |
+| 360d | 2026-01-03 | 0 | 4 | 42 | 6 | 6 | 4 |
+| last720d | 2025-01-08 | 2 | 25 | 52 | 29 | 17 | 29 |
 
 ## Release assets
 
@@ -73,19 +83,6 @@ Total: **28,725** lines of code across **193** files in the top 5 languages.
 | [dive_0.13.1_windows_amd64.zip](https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_amd64.zip) | 3.9 MiB | `native/win/x64` |
 | [dive_0.13.1_windows_arm64.zip](https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_arm64.zip) | 3.6 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **41** distros on [repology.org](https://repology.org/project/dive). **32** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.13.1` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.13.1` | ✅ latest |
-| Void | `0.13.1` | ✅ latest |
-| Alpine edge | `0.13.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.13.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for dive lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dive` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +92,4 @@ Install metadata for dive lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:12:05Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:34:25Z._
